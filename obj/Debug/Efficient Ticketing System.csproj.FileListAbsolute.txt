@@ -1,0 +1,8 @@
+C:\Users\luvuy\source\repos\Efficient Ticketing System\Efficient Ticketing System\bin\Debug\Efficient Ticketing System.exe.config
+C:\Users\luvuy\source\repos\Efficient Ticketing System\Efficient Ticketing System\bin\Debug\Efficient Ticketing System.exe
+C:\Users\luvuy\source\repos\Efficient Ticketing System\Efficient Ticketing System\bin\Debug\Efficient Ticketing System.pdb
+C:\Users\luvuy\source\repos\Efficient Ticketing System\Efficient Ticketing System\obj\Debug\Efficient Ticketing System.csproj.AssemblyReference.cache
+C:\Users\luvuy\source\repos\Efficient Ticketing System\Efficient Ticketing System\obj\Debug\Efficient Ticketing System.csproj.CoreCompileInputs.cache
+C:\Users\luvuy\source\repos\Efficient Ticketing System\Efficient Ticketing System\obj\Debug\Efficient Ticketing System.exe
+C:\Users\luvuy\source\repos\Efficient Ticketing System\Efficient Ticketing System\obj\Debug\Efficient Ticketing System.pdb
+C:\Users\luvuy\source\repos\Efficient Ticketing System\Efficient Ticketing System\obj\Debug\Efficient Ticketing System.exe.config
